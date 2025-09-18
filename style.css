@@ -1,0 +1,70 @@
+/* style.css - Folha de estilos */
+
+/* Estilos gerais */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #160835; /* Fundo cinza claro */
+    color: #ffffff;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Container principal para centralizar o conteúdo */
+.container {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #ffffff;
+    margin-bottom: 40px;
+}
+
+/* Estilo de cada card da plataforma */
+.platform-card {
+    background-color: #ffffff; /* Fundo branco para os cards */
+    border: 1px solid #dddfe2;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.platform-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+}
+
+/* Título do card (link) */
+.platform-card h2 {
+    margin-top: 0;
+    font-size: 1.6em;
+}
+
+.platform-card h2 a {
+    text-decoration: none;
+    color: #0d6efd;
+    font-weight: 600;
+}
+
+.platform-card h2 a:hover {
+    text-decoration: underline;
+}
+
+/* Descrição (snippet) */
+.platform-card .description {
+    color: #606770;
+    line-height: 1.5;
+    margin-top: 10px;
+}
+
+/* Data de descoberta */
+.platform-card .discovered-date {
+    font-size: 0.85em;
+    color: #8a8d91;
+    text-align: right;
+    margin-top: 15px;
+}
